@@ -1,3 +1,15 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
 
-@import "tailwindcss";
+@import 'tailwindcss';
+
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+  --font-jetbrains: "JetBrains Mono", monospace;
+}
+
+html {
+  /* This ensures the scrollbar space is always reserved, even on short pages */
+  overflow-y: scroll;
+}

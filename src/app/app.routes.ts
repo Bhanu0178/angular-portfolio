@@ -6,12 +6,13 @@ export const routes: Routes = [
     pathMatch: 'full',
     redirectTo: 'profile',
   },
+
   {
-    path: 'profile',
+    path: '',
     loadComponent: () => import('../app/layout/main-layout/main-layout').then((c) => c.MainLayout),
     children: [
       {
-        path: '',
+        path: 'profile',
         loadComponent: () => import('../app/pages/profile/profile').then((c) => c.Profile),
       },
       {
@@ -23,13 +24,17 @@ export const routes: Routes = [
         loadComponent: () => import('../app/pages/experience/experience').then((c) => c.Experience),
       },
       {
+         path: 'skills',
+        loadComponent: () => import('../app/pages/skills/skills').then((c) => c.Skills),
+      },
+      {
         path: 'projects',
         loadComponent: () => import('../app/pages/projects/projects').then((c) => c.Projects),
       },
       {
         path: 'contact',
         loadComponent: () => import('../app/pages/contact/contact').then((c) => c.Contact),
-      },
+      }
     ],
   },
 ];

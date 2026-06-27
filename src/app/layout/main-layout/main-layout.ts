@@ -1,13 +1,16 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet, RouterLinkActive, RouterLinkWithHref } from '@angular/router';
 import { NAV_ITEMS, NavItem } from '../../model/nav-item';
+import { RouterLink, RouterOutlet, RouterLinkActive } from '@angular/router';
 
 @Component({
   selector: 'app-main-layout',
-  imports: [RouterOutlet, RouterLinkActive, RouterLinkWithHref],
+  imports: [RouterLink, RouterOutlet, RouterLinkActive],
   templateUrl: './main-layout.html',
   styleUrl: './main-layout.css',
 })
 export class MainLayout {
   protected readonly navItems = signal<NavItem[]>(NAV_ITEMS);
+
+  protected isMenuOpen = false;
+
 }

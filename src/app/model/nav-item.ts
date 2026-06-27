@@ -5,12 +5,20 @@ export interface NavItem {
 
 export const NAV_ITEMS: NavItem[] = [
   {
+    label: 'Home',
+    route: 'profile',
+  },
+  {
     label: 'About',
     route: 'about',
   },
   {
     label: 'Experience',
     route: 'experience',
+  },
+  {
+    label: 'Skills',
+    route: 'skills',
   },
   {
     label: 'Projects',

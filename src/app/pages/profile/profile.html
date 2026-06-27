@@ -1,1 +1,79 @@
-<p>profile works!</p>
+<div class="py-10 space-y-12 font-poppins">
+
+    <!-- Hero -->
+    <section class="space-y-6">
+        <p class="font-jetbrains uppercase tracking-[0.3em] text-xs md:text-sm text-neutral-500">
+            Java Backend Developer
+        </p>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
+            Bhanu Prakash
+            <span class="block text-neutral-500">
+                Kusuma
+            </span>
+        </h1>
+        <p class="border-l-4 border-black pl-5 text-md md:text-lg text-neutral-600 leading-8">
+            Backend-focused Java developer specializing in Spring Boot, REST APIs,
+            Microservices, SQL, and scalable enterprise
+            applications with modern development practices.
+        </p>
+        <div class="flex flex-wrap gap-3 items-center">
+            <span class="rounded-full border border-black px-4 py-2 text-xs font-semibold uppercase tracking-wider">
+                Available for Work
+            </span>
+            <span class="rounded-full bg-black text-white px-4 py-2 text-xs font-semibold uppercase tracking-wider">
+                1.5+ Years Experience
+            </span>
+        </div>
+    </section>
+
+    <!-- Technologies -->
+    <section class="space-y-5">
+        <div>
+            <p class="font-jetbrains text-xs uppercase tracking-[0.25em] text-neutral-500">
+                Technologies
+            </p>
+            <h2 class="text-2xl font-bold mt-2">
+                My Tech Stack
+            </h2>
+        </div>
+        <div class="flex flex-wrap gap-3">
+            @for(skill of topSkills; track skill) {
+
+            <span class="border border-neutral-300 px-4 py-2 text-sm font-medium transition hover:border-black">
+                {{ skill }}
+            </span>
+            }
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="space-y-5">
+        <div>
+            <p class="font-jetbrains text-xs uppercase tracking-[0.25em] text-neutral-500">
+                About
+            </p>
+
+            <h2 class="text-2xl font-bold mt-2">
+                What I Do
+            </h2>
+        </div>
+        <div class="grid md:grid-cols-2 grid-cols-1 gap-4">
+
+            @for(item of whatIDo; track item.label) {
+
+            <div class="rounded-xl border p-6">
+
+                <h3 class="text-lg font-semibold">
+                    {{ item.label }}
+                </h3>
+
+                <p class="mt-2 leading-7 text-neutral-600">
+                    {{ item.description }}
+                </p>
+
+            </div>
+            }
+        </div>
+    </section>
+
+</div>
