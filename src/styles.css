@@ -10,6 +10,5 @@
 }
 
 html {
-  /* This ensures the scrollbar space is always reserved, even on short pages */
-  overflow-y: scroll;
+  scrollbar-gutter: stable;
 }

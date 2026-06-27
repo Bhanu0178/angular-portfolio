@@ -1,8 +1,7 @@
-<div class="flex flex-col mx-auto max-w-5xl min-h-screen px-5 select-none">
+<div class="flex flex-col mx-auto max-w-5xl px-5 select-none">
     <!-- Header Section -->
-    <!-- Added: sticky, top-0, z-50, and bg-white -->
-    <header class="sticky top-0 z-50 bg-white border-b border-neutral-200 py-5 font-jetbrains">
-        <div class="flex justify-between items-center">
+    <header class="sticky top-0 z-50 h-20 bg-white border-b border-neutral-200 font-jetbrains">
+        <div class="flex h-full justify-between items-center">
             <h1 class="font-jetbrains text-2xl font-semibold">
                 JAVA_DEV
             </h1>
@@ -62,8 +61,7 @@
     </header>
 
     <!-- Main Section -->
-    <!-- Added mt-10 here instead of space-y-10 on parent to keep header at top -->
-    <main class="flex-1">
+    <main>
         <router-outlet></router-outlet>
     </main>
 </div>
