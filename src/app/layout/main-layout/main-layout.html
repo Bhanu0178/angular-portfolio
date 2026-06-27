@@ -8,11 +8,19 @@
             </h1>
 
             <!-- Desktop Navigation -->
-            <nav class="hidden md:flex gap-6 items-center text-md font-poppins">
+            <nav class="hidden md:flex gap-2 items-center text-sm font-poppins">
                 @for (item of navItems(); track item.label) {
                 <a [routerLink]="item.route"
-                routerLinkActive="underline"
-                class="hover:underline underline-offset-12">
+                 routerLinkActive="!bg-black !text-white hover:!bg-black"
+                [routerLinkActiveOptions]="{exact: true}"
+                class="px-4 py-2
+                rounded-full
+                text-sm
+                font-medium
+                transition-all
+                duration-200
+                hover:bg-neutral-200
+                hover:text-black">
                     {{ item.label }}
                 </a>
                 }
@@ -33,14 +41,22 @@
 
         <!-- Mobile Navigation -->
         @if (isMenuOpen) {
-        <nav class="flex flex-col mt-4 gap-4 md:hidden border-t pt-4 font-poppins bg-white">
-            @for (item of navItems(); track item.label) {
-            <a [routerLink]="item.route" (click)="isMenuOpen = false"
-             routerLinkActive="underline"
-                class="hover:underline underline-offset-12">
-                {{ item.label }}
-            </a>
-            }
+        <nav class="flex flex-col mt-4 gap-2 md:hidden border-t pt-4 font-poppins bg-white">
+             @for (item of navItems(); track item.label) {
+                <a [routerLink]="item.route" (click)="isMenuOpen = false"
+                 routerLinkActive="!bg-black !text-white hover:!bg-black"
+                [routerLinkActiveOptions]="{exact: true}"
+                class="px-4 py-2
+                rounded-full
+                text-sm
+                font-medium
+                transition-all
+                duration-200
+                hover:bg-neutral-200
+                hover:text-black">
+                    {{ item.label }}
+                </a>
+                }
         </nav>
         }
     </header>
