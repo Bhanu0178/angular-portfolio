@@ -4,7 +4,7 @@
       Tech Stack
     </p>
     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">Skills</h1>
-    <p class="text-md md:text-base md:max-w-3xl text-neutral-600 leading-8">
+    <p class="border-l-4 md:max-w-4xl border-black pl-5 text-md md:text-lg text-neutral-600 leading-8">
       My technical foundation is built on the Java ecosystem, specializing in creating robust
       backend architectures with Spring Boot.
     </p>
@@ -17,7 +17,7 @@
             <img [src]="item.image" class="h-5" alt="icon" />
             <p class="font-semibold tracking-wide font-jetbrains">{{ item.label }}</p>
           </div>
-          <div class="flex flex-wrap gap-3 pl-5 border-l-4 font-jetbrains md:max-w-4xl">
+          <div class="flex flex-wrap gap-3 pl-5 border-l font-jetbrains md:max-w-4xl">
             @for (skill of item.skills; track skill) {
               <span
                 class="border border-neutral-300 px-4 py-2 text-sm font-medium transition hover:border-black"
