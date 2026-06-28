@@ -10,17 +10,17 @@ export const NAV_ITEMS: INavItem[] = [
     route: 'about',
   },
   {
-    label: 'Experience',
+    label: 'Work',
     route: 'experience',
   },
   {
     label: 'Skills',
     route: 'skills',
   },
-  {
-    label: 'Projects',
-    route: 'projects',
-  },
+  // {
+  //   label: 'Projects',
+  //   route: 'projects',
+  // },
   {
     label: 'Contact',
     route: 'contact',
