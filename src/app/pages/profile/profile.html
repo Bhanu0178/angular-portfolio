@@ -32,7 +32,8 @@
         </div>
         <div class="flex flex-wrap gap-3">
             @for (skill of topSkills(); track skill) {
-            <span class="border border-neutral-300 px-4 py-2 text-sm font-medium transition hover:border-black">
+            <span
+                class="font-jetbrains border border-neutral-300 px-4 py-2 text-sm font-medium transition hover:border-black">
                 {{ skill }}
             </span>
             }
@@ -48,7 +49,7 @@
         </div>
         <div class="grid md:grid-cols-2 grid-cols-1 gap-4">
             @for (item of whatIDo(); track item.label) {
-            <div class="rounded-xl border border-neutral-400 p-6">
+            <div class="border border-neutral-400 p-6">
                 <h3 class="text-lg font-semibold">
                     {{ item.label }}
                 </h3>
