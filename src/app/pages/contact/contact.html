@@ -52,8 +52,13 @@
 
         <div class="flex flex-wrap gap-3">
           @for (item of connectWithMe(); track item.label) {
-          <a [href]="item.link"
-            class="px-4 py-2 border border-neutral-400 text-sm font-medium rounded-full hover:bg-black hover:border-black hover:text-white transition-all duration-200">{{item.label}}
+          <a [href]="item.link" target="_blank" rel="noopener noreferrer"
+            class="group flex items-center gap-1 rounded-full border border-neutral-400 px-4 py-2 text-sm font-medium transition-all duration-200 hover:border-black hover:bg-black hover:text-white">
+            <span>{{ item.label }}</span>
+
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 -960 960 960" fill="currentColor">
+              <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" />
+            </svg>
           </a>
           }
         </div>
