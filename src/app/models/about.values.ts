@@ -2,7 +2,7 @@ import { CertificationInfo, EducationInfo } from './about.model';
 
 export const EDUCATION_INFO: EducationInfo[] = [
   {
-    courseType: "Bachelor's of Technology (B.Tech)",
+    courseType: "Bachelor's of Technology",
     course: 'Mechanical Engineering',
     name: 'CMR Technical Campus, Hyderabad',
     cgpa: 7.23,
