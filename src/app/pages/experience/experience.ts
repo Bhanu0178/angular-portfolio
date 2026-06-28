@@ -6,6 +6,4 @@ import { Component } from '@angular/core';
   templateUrl: './experience.html',
   styleUrl: './experience.css',
 })
-export default class Experience {
-
-}
+export default class Experience {}

@@ -1,67 +1,71 @@
 <div class="flex flex-col mx-auto max-w-5xl px-5 select-none">
-    <!-- Header Section -->
-    <header class="sticky top-0 z-50 h-20 bg-white border-b border-neutral-200 font-jetbrains">
-        <div class="flex h-full justify-between items-center">
-            <h1 class="font-jetbrains text-2xl font-semibold">
-                JAVA_DEV
-            </h1>
+  <!-- Header Section -->
+  <header class="sticky top-0 z-50 h-20 bg-white border-b border-neutral-200 font-jetbrains">
+    <div class="flex h-full justify-between items-center">
+      <h1 class="font-jetbrains text-2xl font-semibold">JAVA_DEV</h1>
 
-            <!-- Desktop Navigation -->
-            <nav class="hidden md:flex gap-2 items-center text-sm font-poppins">
-                @for (item of navItems(); track item.label) {
-                <a [routerLink]="item.route"
-                 routerLinkActive="!bg-black !text-white hover:!bg-black"
-                [routerLinkActiveOptions]="{exact: true}"
-                class="px-4 py-2
-                rounded-full
-                text-sm
-                font-medium
-                transition-all
-                duration-200
-                hover:bg-neutral-200
-                hover:text-black">
-                    {{ item.label }}
-                </a>
-                }
-            </nav>
-
-            <!-- Mobile Toggle Button -->
-            <button class="md:hidden p-2" (click)="isMenuOpen = !isMenuOpen">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
-                    stroke="currentColor">
-                    @if (!isMenuOpen) {
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
-                    } @else {
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-                    }
-                </svg>
-            </button>
-        </div>
-
-        <!-- Mobile Navigation -->
-        @if (isMenuOpen) {
-        <nav class="flex flex-col mt-4 gap-2 md:hidden border-t pt-4 font-poppins bg-white">
-             @for (item of navItems(); track item.label) {
-                <a [routerLink]="item.route" (click)="isMenuOpen = false"
-                 routerLinkActive="!bg-black !text-white hover:!bg-black"
-                [routerLinkActiveOptions]="{exact: true}"
-                class="px-4 py-2
-                rounded-full
-                text-sm
-                font-medium
-                transition-all
-                duration-200
-                hover:bg-neutral-200
-                hover:text-black">
-                    {{ item.label }}
-                </a>
-                }
-        </nav>
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex gap-2 items-center text-sm font-poppins">
+        @for (item of navItems(); track item.label) {
+          <a
+            [routerLink]="item.route"
+            routerLinkActive="!bg-black !text-white hover:!bg-black"
+            [routerLinkActiveOptions]="{ exact: true }"
+            class="px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 hover:bg-neutral-200 hover:text-black"
+          >
+            {{ item.label }}
+          </a>
         }
-    </header>
+      </nav>
 
-    <!-- Main Section -->
-    <main>
-        <router-outlet></router-outlet>
-    </main>
+      <!-- Mobile Toggle Button -->
+      <button class="md:hidden p-2" (click)="isMenuOpen.update((prev) => !prev)">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="h-6 w-6"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          @if (!isMenuOpen()) {
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16m-7 6h7"
+            />
+          } @else {
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          }
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation -->
+    @if (isMenuOpen()) {
+      <nav class="absolute left-0 right-0 top-20 flex flex-col gap-2 md:hidden bg-white border-b border-neutral-200 p-4 font-poppins shadow-sm">
+        @for (item of navItems(); track item.label) {
+          <a
+            [routerLink]="item.route"
+            (click)="isMenuOpen.set(false)"
+            routerLinkActive="!bg-black !text-white hover:!bg-black"
+            [routerLinkActiveOptions]="{ exact: true }"
+            class="px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 hover:bg-neutral-200 hover:text-black"
+          >
+            {{ item.label }}
+          </a>
+        }
+      </nav>
+    }
+  </header>
+
+  <!-- Main Section -->
+  <main>
+    <router-outlet></router-outlet>
+  </main>
 </div>

@@ -1,9 +1,6 @@
-export interface NavItem {
-  label: string;
-  route: string;
-}
+import { INavItem } from './main-layout.model';
 
-export const NAV_ITEMS: NavItem[] = [
+export const NAV_ITEMS: INavItem[] = [
   {
     label: 'Home',
     route: 'profile',

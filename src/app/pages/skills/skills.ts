@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
+import { AI_SKILLS, BACKEND_SKILLS, DATABASE_SKILLS, FRONTEND_SKILLS, TOOL_SKILLS, TYPE_OF_SKILLS } from '../../models/skills.values';
+import { TypeOfSkills } from '../../models/skills.model';
 
 @Component({
   selector: 'app-skills',
@@ -7,69 +9,17 @@ import { Component } from '@angular/core';
   styleUrl: './skills.css',
 })
 export default class Skills {
-  backendSkills = [
-    'JAVA',
-    'Spring Boot',
-    'Spring Data JPA',
-    'Spring Security',
-    'Microservices',
-    'REST APIs',
-    'Hibernate',
-    'JWT',
-    'Flyway',
-    'JUnit 5',
-    'Mockito',
-    'AWS S3',
-  ];
 
-  databaseSkills = ['PostgreSQL', 'MySQL', 'RDBMS', 'SQL'];
+  protected readonly backendSkills = signal<string[]>(BACKEND_SKILLS);
 
-  frontendSkills = ['Angular', 'TypeScript', 'Tailwind CSS', 'HTML5', 'CSS3', 'Bootstrap'];
+  protected readonly databaseSkills = signal<string[]>(DATABASE_SKILLS);
 
-  toolSkills = [
-    'Git',
-    'GitHub',
-    'Docker',
-    'Maven',
-    'SonarQube',
-    'Postman',
-    'Swagger',
-    'IntelliJ IDEA',
-    'VS Code',
-  ];
+  protected readonly frontendSkills = signal<string[]>(FRONTEND_SKILLS);
 
-  aiSkills = [
-    'ChatGPT',
-    'GitHub Copilot',
-    'Claude',
-    'Prompt Engineer'
-  ]
+  protected readonly toolSkills = signal<string[]>(TOOL_SKILLS);
 
-  typeOfSkills = [
-    {
-      label: 'AI',
-      skills: this.aiSkills,
-      image: '/artificial-intelligence.png'
-    },
-    {
-      label: 'BACKEND DEVELOPMENT',
-      skills: this.backendSkills,
-      image: '/server.png'
-    },
-    {
-      label: 'FRONTEND & DESIGN',
-      skills: this.frontendSkills,
-      image: '/web-design.png' 
-    },
-    {
-      label: 'DATABASE & CACHE',
-      skills: this.databaseSkills,
-      image: '/data-server.png' 
-    },
-    {
-      label: 'TOOLS & DEVOPS',
-      skills: this.toolSkills,
-      image: '/tool.png' 
-    },
-  ];
+  protected readonly aiSkills = signal<string[]>(AI_SKILLS);
+
+  protected readonly typeOfSkills = signal<TypeOfSkills[]>(TYPE_OF_SKILLS);
+  
 }

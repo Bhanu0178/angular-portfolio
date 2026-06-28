@@ -6,6 +6,4 @@ import { Component } from '@angular/core';
   templateUrl: './contact.html',
   styleUrl: './contact.css',
 })
-export default class Contact {
-
-}
+export default class Contact {}

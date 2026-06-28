@@ -1,6 +1,6 @@
 import { Component, signal } from '@angular/core';
-import { NAV_ITEMS, NavItem } from '../../model/nav-item';
-import { RouterLink, RouterOutlet, RouterLinkActive } from '@angular/router';
+import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import { NAV_ITEMS } from '../../models/main-layout.values';
 
 @Component({
   selector: 'app-main-layout',
@@ -9,8 +9,7 @@ import { RouterLink, RouterOutlet, RouterLinkActive } from '@angular/router';
   styleUrl: './main-layout.css',
 })
 export default class MainLayout {
-  protected readonly navItems = signal<NavItem[]>(NAV_ITEMS);
+  protected readonly navItems = signal(NAV_ITEMS);
 
-  protected isMenuOpen = false;
-
+  protected isMenuOpen = signal(false);
 }
