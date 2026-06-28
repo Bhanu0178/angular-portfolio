@@ -8,7 +8,7 @@ import { RouterLink, RouterOutlet, RouterLinkActive } from '@angular/router';
   templateUrl: './main-layout.html',
   styleUrl: './main-layout.css',
 })
-export class MainLayout {
+export default class MainLayout {
   protected readonly navItems = signal<NavItem[]>(NAV_ITEMS);
 
   protected isMenuOpen = false;

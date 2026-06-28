@@ -6,7 +6,7 @@ import { Component } from '@angular/core';
   templateUrl: './skills.html',
   styleUrl: './skills.css',
 })
-export class Skills {
+export default class Skills {
   backendSkills = [
     'JAVA',
     'Spring Boot',
