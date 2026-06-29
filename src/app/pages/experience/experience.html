@@ -46,8 +46,8 @@
           </div>
           <ul class="space-y-3">
             @for (responsibility of item.responsibilities; track $index) {
-            <li class="flex gap-3">
-              <div class="flex h-6 w-4 items-center justify-center rounded-full">
+            <li class="flex gap-3 md:max-w-4xl">
+              <div class="flex h-6 w-4 items-center justify-center">
                 ✓
               </div>
 
@@ -58,7 +58,7 @@
             }
           </ul>
         </div>
-        <div class="flex flex-wrap gap-4 font-jetbrains md:max-w-4xl">
+        <div class="flex flex-wrap gap-4 font-jetbrains">
           @for (skill of item.skills; track skill) {
           <span class="border border-neutral-300 px-4 py-2 text-sm font-medium transition hover:border-black">
             {{skill}}
