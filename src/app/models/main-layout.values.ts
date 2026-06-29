@@ -3,7 +3,7 @@ import { INavItem } from './main-layout.model';
 export const NAV_ITEMS: INavItem[] = [
   {
     label: 'Home',
-    route: 'profile',
+    route: '',
   },
   {
     label: 'About',
