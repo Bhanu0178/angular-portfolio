@@ -3,10 +3,10 @@
     <p class="font-jetbrains uppercase tracking-[0.3em] text-xs md:text-sm text-neutral-500">
       COURSE HISTORY
     </p>
-    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
+    <h2 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
       My learning
       <span class="block text-neutral-500"> journey </span>
-    </h1>
+    </h2>
     <p class="border-l-4 md:max-w-3xl border-black pl-5 text-md md:text-lg text-neutral-600 leading-8">
       My academic background and professional learning that shaped my journey into software development.
     </p>
@@ -14,9 +14,9 @@
 
   <!-- Certification -->
   <section class="space-y-5">
-    <h2 class="text-2xl font-bold uppercase tracking-wider leading-tight">
+    <h3 class="text-2xl font-bold uppercase tracking-wider leading-tight">
       Certification
-    </h2>
+    </h3>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
       @for (item of certificationInfo(); track item.name) {
       <div class="border border-neutral-400 flex md:flex-row md:items-center md:justify-between flex-col gap-6 p-6">
@@ -38,9 +38,9 @@
 
   <!-- Education -->
   <section class="space-y-5">
-    <h2 class="text-2xl font-bold uppercase leading-tight tracking-wide">
+    <h3 class="text-2xl font-bold uppercase leading-tight tracking-wide">
       Education
-    </h2>
+    </h3>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4 ">
       @for (item of educationInfo(); track item.courseType) {
       <div class="border border-neutral-400 flex flex-col gap-6 p-6">

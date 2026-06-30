@@ -4,10 +4,10 @@
     <p class="font-jetbrains uppercase tracking-[0.3em] text-xs md:text-sm text-neutral-500">
       Contact
     </p>
-    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
+    <h2 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
       Let's work
       <span class="block text-neutral-500"> together </span>
-    </h1>
+    </h2>
     <p class="border-l-4 md:max-w-4xl border-black pl-5 text-md md:text-lg text-neutral-600 leading-8">
       Whether you have a project in mind, a freelance opportunity, or just want
       to connect, feel free to reach out. I'll get back to you as soon as
@@ -25,7 +25,7 @@
         @for (item of contactList(); track item.label) {
         <div class="flex gap-3 items-center">
           <div class="border hover:border-black transition border-neutral-400 hover:border p-2">
-            <img [src]="item.link" [alt]="item.label" class="h-5 w-5" loading="eager">
+            <img [src]="item.link" [alt]="item.label" [alt]="item.label" class="h-5 w-5" loading="eager">
           </div>
           <div>
             <p class="text-sm text-neutral-500 font-semibold">{{item.label}}</p>
@@ -46,9 +46,9 @@
       <!-- Social Links -->
       <div class="space-y-6">
 
-        <h3 class="text-lg font-semibold">
+        <h4 class="text-lg font-semibold">
           Connect with me
-        </h3>
+        </h4>
 
         <div class="flex flex-wrap gap-3">
           @for (item of connectWithMe(); track item.label) {

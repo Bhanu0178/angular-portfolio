@@ -3,7 +3,7 @@
     <p class="font-jetbrains uppercase tracking-[0.3em] text-xs md:text-sm text-neutral-500">
       Tech Stack
     </p>
-    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">Skills</h1>
+    <h2 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">Skills</h2>
     <p class="border-l-4 md:max-w-4xl border-black pl-5 text-md md:text-lg text-neutral-600 leading-8">
       My technical foundation is built on the Java ecosystem, specializing in creating robust
       backend architectures with Spring Boot.
@@ -14,7 +14,7 @@
       @for (item of typeOfSkills(); track item.label) {
         <div class="space-y-6">
           <div class="flex flex-wrap gap-2">
-            <img [src]="item.image" class="h-5 w-5" alt="icon" />
+            <img [src]="item.image" class="h-5 w-5" [alt]="item.label" />
             <p class="font-semibold tracking-wide font-jetbrains">{{ item.label }}</p>
           </div>
           <div class="flex flex-wrap gap-3 pl-5 border-l font-jetbrains md:max-w-4xl">
