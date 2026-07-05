@@ -3,7 +3,7 @@ import { ExperienceInfo } from './experience.model';
 export const EXPERIENCE_INFO: ExperienceInfo[] = [
   {
     role: 'Java Developer',
-    company: 'Enatch Tech Services Pvt Ltd',
+    company: 'Encatch Tech Services Private Limited',
     responsibilities: [
       'Contributing to the development of the Academy Management System by building secure REST APIs, implementing authentication and authorization, optimizing database interactions, and maintaining code quality throughout the software development lifecycle.',
       'Collaborating with cross-functional teams in an Agile environment to deliver reliable software solutions, resolve issues, and continuously enhance application performance and functionality.',
