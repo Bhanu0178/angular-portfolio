@@ -8,37 +8,37 @@ export const routes: Routes = [
         path: '',
         loadComponent: () => import('../app/pages/profile/profile'),
         title:
-          'Bhanu Prakash Kusuma | Java Backend Developer | Spring Boot Developer | Hyderabad',
+          'Bhanu Prakash Kusuma | Java Developer | Spring Boot Developer | Hyderabad',
       },
       {
         path: 'about',
         loadComponent: () => import('../app/pages/about/about'),
         title:
-          'About Bhanu Prakash Kusuma | Java Backend Developer | Spring Boot',
+          'About | Bhanu Prakash Kusuma | Java Developer',
       },
       {
         path: 'experience',
         loadComponent: () => import('../app/pages/experience/experience'),
         title:
-          'Experience | Bhanu Prakash Kusuma | Java Backend Developer',
+          'Experience | Bhanu Prakash Kusuma | Java Developer',
       },
       {
         path: 'skills',
         loadComponent: () => import('../app/pages/skills/skills'),
         title:
-          'Java, Spring Boot & Angular Skills | Bhanu Prakash Kusuma',
+          'Skills | Bhanu Prakash Kusuma | Java Developer',
       },
       {
         path: 'projects',
         loadComponent: () => import('../app/pages/projects/projects'),
         title:
-          'Java Spring Boot Projects | Bhanu Prakash Kusuma',
+          'Projects | Bhanu Prakash Kusuma | Java Developer',
       },
       {
         path: 'contact',
         loadComponent: () => import('../app/pages/contact/contact'),
         title:
-          'Contact Bhanu Prakash Kusuma | Java Backend Developer',
+          'Contact | Bhanu Prakash Kusuma | Java Developer',
       },
     ],
   },
