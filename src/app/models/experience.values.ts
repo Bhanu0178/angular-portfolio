@@ -13,9 +13,10 @@ export const EXPERIENCE_INFO: ExperienceInfo[] = [
     skills: [
       'Java',
       'Spring Boot',
-      'Spring Data JPA',
       'Spring Security',
-      'JWT',
+      'JWT - RBAC',
+      'REST APIs',
+      'Spring Data JPA',
       'PostgreSQL',
       'Flyway',
     ],
@@ -33,8 +34,7 @@ export const EXPERIENCE_INFO: ExperienceInfo[] = [
     skills: [
       'Java',
       'Spring Boot',
-      'Spring Security',
-      'JWT',
+      'REST APIs',
       'JPA',
       'Hibernate',
       'PostgreSQL',

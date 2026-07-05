@@ -3,8 +3,8 @@ import { ContactInfo, WhatIDo } from './profile.model';
 export const TOP_SKILLS: string[] = [
   'JAVA',
   'Spring Boot',
+  'REST APIs',
   'PostgreSQL',
-  'Microservices',
   'AWS',
   'Angular',
 ];
