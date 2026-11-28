@@ -9,7 +9,7 @@ export const EXPERIENCE_INFO: ExperienceInfo[] = [
       'Collaborating with cross-functional teams in an Agile environment to deliver reliable software solutions, resolve issues, and continuously enhance application performance and functionality.',
     ],
     projects: ['Academy Management System'],
-    duration: 'Nov 2025 - Present',
+    duration: 'Nov 2025 - Aug 2026',
     skills: [
       'Java',
       'Spring Boot',
@@ -30,17 +30,8 @@ export const EXPERIENCE_INFO: ExperienceInfo[] = [
       'Worked closely with developers and QA teams in an Agile environment to develop REST APIs, integrate cloud services, optimize application performance, and deliver scalable, high-quality software solutions that meet business requirements.',
     ],
     projects: ['CRM', 'HRMS', 'Marketplace'],
-    duration: 'Aug 2024 - July 2025',
-    skills: [
-      'Java',
-      'Spring Boot',
-      'REST APIs',
-      'JPA',
-      'Hibernate',
-      'PostgreSQL',
-      'Flyway',
-      'AWS',
-    ],
+    duration: 'Aug 2024 - Jul 2025',
+    skills: ['Java', 'Spring Boot', 'REST APIs', 'JPA', 'Hibernate', 'PostgreSQL', 'Flyway', 'AWS'],
     location: 'Bengaluru',
   },
 ];
